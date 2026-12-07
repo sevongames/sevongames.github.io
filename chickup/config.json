@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "ads": {
+    "enabled": true,
+    "victoriesPerAd": 1,
+    "minMinutesBetweenAds": 0,
+    "noAdFirstMinutes": 0,
+    "adFreeUpToLevel": 3,
+    "adFreeFromLevel": 96
+  },
+  "playBoard": {
+    "tasteSeconds": 60
+  },
+  "economy": {
+    "roundSatietyCost": 10
+  }
+}
