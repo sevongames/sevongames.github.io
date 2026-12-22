@@ -2,7 +2,7 @@
   "schema": 1,
   "ads": {
     "enabled": true,
-    "victoriesPerAd": 1,
+    "victoriesPerAd": 2,
     "minMinutesBetweenAds": 0,
     "noAdFirstMinutes": 0,
     "adFreeUpToLevel": 3,
